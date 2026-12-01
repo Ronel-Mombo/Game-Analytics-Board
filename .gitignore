@@ -42,3 +42,6 @@ dist/
 # Database (optional - don't ignore if you want to track your sample database)
 *.db
 
+backend/.venv/
+data/raw/
+.ipynb_checkpoints/
